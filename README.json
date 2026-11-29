@@ -21,7 +21,7 @@
                 "open_issues": 1967,
                 "owner": "open-mmlab",
                 "repo": "mmdetection",
-                "stars": 33055,
+                "stars": 33056,
                 "topics": [
                   "cascade-rcnn",
                   "convnext",
@@ -63,7 +63,7 @@
                 "open_issues": 166,
                 "owner": "om-ai-lab",
                 "repo": "VLM-R1",
-                "stars": 6049,
+                "stars": 6048,
                 "topics": [
                   "deepseek-r1",
                   "grpo",
@@ -137,7 +137,7 @@
                 "open_issues": 59,
                 "owner": "shenyunhang",
                 "repo": "APE",
-                "stars": 646,
+                "stars": 647,
                 "topics": [
                   "image-segmentation",
                   "object-detection",
@@ -397,10 +397,10 @@
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T16:02:30Z",
-                    "open_issues": 2023,
+                    "open_issues": 2024,
                     "owner": "google-research",
                     "repo": "google-research",
-                    "stars": 39567,
+                    "stars": 39577,
                     "topics": [
                       "ai",
                       "machine-learning",
@@ -425,7 +425,7 @@
                     "open_issues": 691,
                     "owner": "microsoft",
                     "repo": "unilm",
-                    "stars": 22254,
+                    "stars": 22252,
                     "topics": [
                       "beit",
                       "beit-3",
@@ -512,10 +512,10 @@
                     "language": "Python",
                     "license": "NOASSERTION",
                     "last_commit": "2024-08-07T02:37:06Z",
-                    "open_issues": 326,
+                    "open_issues": 327,
                     "owner": "QwenLM",
                     "repo": "Qwen-VL",
-                    "stars": 6729,
+                    "stars": 6728,
                     "topics": [
                       "large-language-models",
                       "vision-language-model"
@@ -786,10 +786,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T16:02:30Z",
-                "open_issues": 2023,
+                "open_issues": 2024,
                 "owner": "google-research",
                 "repo": "google-research",
-                "stars": 39567,
+                "stars": 39577,
                 "topics": [
                   "ai",
                   "machine-learning",
@@ -811,10 +811,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T16:02:30Z",
-                "open_issues": 2023,
+                "open_issues": 2024,
                 "owner": "google-research",
                 "repo": "google-research",
-                "stars": 39567,
+                "stars": 39577,
                 "topics": [
                   "ai",
                   "machine-learning",
@@ -2438,7 +2438,7 @@
                 "open_issues": 0,
                 "owner": "avaxiao",
                 "repo": "TextRegion",
-                "stars": 54,
+                "stars": 53,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:25:33.857Z"
@@ -3034,7 +3034,7 @@
                 "open_issues": 4,
                 "owner": "samschulter",
                 "repo": "omnilabeltools",
-                "stars": 23,
+                "stars": 24,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:25:33.857Z"
@@ -3232,7 +3232,7 @@
                 "open_issues": 691,
                 "owner": "microsoft",
                 "repo": "unilm",
-                "stars": 22254,
+                "stars": 22252,
                 "topics": [
                   "beit",
                   "beit-3",
@@ -3611,7 +3611,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:07:28.742Z",
+    "last_updated": "2026-11-29T00:47:03.555Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of papers and resources related to Described Object Detection, Open-Vocabulary/Open-World Object Detection and Referring Expression Comprehension. Updated frequently and pull requests welcomed.",
